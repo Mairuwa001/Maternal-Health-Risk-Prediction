@@ -1,6 +1,6 @@
 # ==========================================
 # Maternal Health Risk Prediction App
-# Developed by: Bilyaminu Khalil
+# Developed by: Abubakar Ahmed 
 # ==========================================
 
 # Import the required libraries
@@ -32,7 +32,7 @@ This application predicts maternal health risk using a Random Forest Machine Lea
 - Heart Rate
 
 Developed by:
-Khalil Bilyaminu
+Abubakar Ahmed 
 """)
 # ------------------------------------------
 # Page Title
